@@ -85,3 +85,4 @@ num55=int(input("enter 2nd value : ")) #to concatinate remove int
 print(num44+num55)
 
 
+#to take input  command in termina; -> python filename.py
